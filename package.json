@@ -7,7 +7,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "serv": "webpack",
+    "build": "webpack",
+    "serv": "http-server",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
